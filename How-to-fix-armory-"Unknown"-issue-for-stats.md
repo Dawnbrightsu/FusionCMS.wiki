@@ -16,7 +16,7 @@ PlayerSaveInterval = 90000
 #        Default:     0  - (Disabled, Do not save character stats)
 #                     1+ - (Enabled, Level beyond which character stats are saved)
 
-PlayerSave.Stats.MinLevel = 1
+PlayerSave.Stats.MinLevel = 0
 
 #
 #    PlayerSave.Stats.SaveOnlyOnLogout
@@ -24,4 +24,7 @@ PlayerSave.Stats.MinLevel = 1
 #        Default:     1 - (Enabled, Only save on logout)
 #                     0 - (Disabled, Save on every player save)
 
-PlayerSave.Stats.SaveOnlyOnLogout = 0 
+PlayerSave.Stats.SaveOnlyOnLogout = 1 ```
+
+
+Change PlayerSave.Stats.MinLevel to 1 and PlayerSave.Stats.SaveOnlyOnLogout to 0 and with PlayerSaveInterval you can set the interval you want to save.
