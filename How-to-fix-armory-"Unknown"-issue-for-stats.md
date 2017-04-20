@@ -24,4 +24,4 @@ PlayerSave.Stats.MinLevel = 1
 #        Default:     1 - (Enabled, Only save on logout)
 #                     0 - (Disabled, Save on every player save)
 
-PlayerSave.Stats.SaveOnlyOnLogout = 0 ```
+PlayerSave.Stats.SaveOnlyOnLogout = 0 
