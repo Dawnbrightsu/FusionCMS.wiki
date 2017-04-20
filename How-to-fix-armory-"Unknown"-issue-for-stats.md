@@ -4,8 +4,7 @@ The issue is not with FusionCMS, you will like to enable some config on your wor
 
 You first want to navigate to your world config, you want to find the following lines
 
-#
-#    PlayerSaveInterval
+`#    PlayerSaveInterval
 #        Description: Time (in milliseconds) for player save interval.
 #        Default:     90000 - (90 seconds)
 
@@ -25,4 +24,4 @@ PlayerSave.Stats.MinLevel = 1
 #        Default:     1 - (Enabled, Only save on logout)
 #                     0 - (Disabled, Save on every player save)
 
-PlayerSave.Stats.SaveOnlyOnLogout = 0
+PlayerSave.Stats.SaveOnlyOnLogout = 0`
