@@ -4,7 +4,7 @@ The issue is not with FusionCMS, you will like to enable some config on your wor
 
 You first want to navigate to your world config, you want to find the following lines
 
-`#    PlayerSaveInterval
+``#    PlayerSaveInterval``
 #        Description: Time (in milliseconds) for player save interval.
 #        Default:     90000 - (90 seconds)
 
