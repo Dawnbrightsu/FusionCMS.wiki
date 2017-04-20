@@ -1,1 +1,1 @@
-Welcome to the Dawnbrightsu's FusionCMS wiki!
+Welcome to the Dawnbrightsu's FusionCMS wiki! Here I will post fixes you need to do to your server or manual ones that you need to do to FusionCMS to make it work 100%
